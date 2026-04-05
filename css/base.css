@@ -1,0 +1,156 @@
+/* ══════════════════════════════════════════
+   base.css  —  variables, reset, global
+══════════════════════════════════════════ */
+
+/* ── CSS Variables ── */
+:root {
+  --bg:       #050d1a;
+  --bg2:      #081020;
+  --navy:     #0a1628;
+  --card:     #0d1a30;
+  --border:   rgba(0, 230, 200, 0.15);
+  --cyan:     #00e6c8;
+  --cyan2:    #00bfff;
+  --green:    #00ff88;
+  --purple:   #a855f7;
+  --orange:   #f59e0b;
+  --pink:     #ec4899;
+  --white:    #e8f4fd;
+  --muted:    #4a6080;
+  --text:     #b8d4f0;
+  --grid:     rgba(0, 180, 255, 0.04);
+
+  /* syntax highlight */
+  --syn-kw:   #c792ea;
+  --syn-fn:   #82aaff;
+  --syn-key:  #f07178;
+  --syn-str:  #c3e88d;
+  --syn-bool: #ff9cac;
+  --syn-num:  #f78c6c;
+  --syn-op:   #89ddff;
+  --syn-cmt:  #546e7a;
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* ── Dot-grid background ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+}
+
+/* ── Custom cursor ── */
+#cur {
+  width: 10px; height: 10px;
+  background: var(--cyan);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width .2s, height .2s;
+  mix-blend-mode: screen;
+}
+#curR {
+  width: 32px; height: 32px;
+  border: 1.5px solid var(--cyan);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  opacity: .4;
+  transition: width .3s, height .3s;
+}
+#cur.big  { width: 16px; height: 16px; }
+#curR.big { width: 44px; height: 44px; opacity: .7; }
+
+/* ── Sections shared ── */
+section {
+  position: relative;
+  z-index: 1;
+  padding: 6rem 6vw;
+}
+.sec-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.sec-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: .68rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: .6rem;
+}
+.sec-badge::before {
+  content: '';
+  width: 22px; height: 1px;
+  background: var(--cyan);
+}
+.sec-title {
+  font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 3rem;
+}
+
+/* ── Scroll reveal ── */
+.rev {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s, transform .7s;
+}
+.rev.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track  { background: var(--bg); }
+::-webkit-scrollbar-thumb  { background: rgba(0,230,200,.3); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--cyan); }
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 2rem 3rem;
+  border-top: 1px solid var(--border);
+  font-size: .7rem;
+  color: var(--muted);
+  position: relative;
+  z-index: 1;
+}
+footer span { color: var(--cyan); }
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  section { padding: 4rem 1.5rem; }
+}

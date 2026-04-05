@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaurav Katre — Full Stack Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div id="cur"></div>
+  <div id="curR"></div>
+
+  <!-- ══════════ NAV ══════════ -->
+  <nav id="mainNav">
+    <a href="#home"        class="active"><span class="ni">🏠</span> Home</a>
+    <a href="#skills">     <span class="ni">💻</span> Skills</a>
+    <a href="#experience"> <span class="ni">💼</span> Experience</a>
+    <a href="#education">  <span class="ni">🎓</span> Education</a>
+    <a href="#projects">   <span class="ni">📂</span> Projects</a>
+    <a href="#contact">    <span class="ni">✉️</span> Contact</a>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="home">
+    <div class="hero-wrap">
+
+      <!-- Left text -->
+      <div class="hero-left">
+        <div class="welcome-badge">
+          <div class="dot"></div>
+          Welcome to my universe
+        </div>
+
+        <div class="hero-hello">Hell<span class="star">✦</span>o</div>
+        <div class="hero-im">
+          <span class="plain">I'm </span><span class="name-cyan">Gaurav</span>
+        </div>
+        <div class="hero-surname">Katre</div>
+
+        <div class="hero-role-badge">
+          <span>⚡</span>
+          <span class="tw-wrap">
+            <span id="twText"></span><span class="tw-cursor"></span>
+          </span>
+        </div>
+
+        <p class="hero-desc">
+          Full Stack Engineer 🚀 | Open Source contributor ⚙️ |
+          Crafting scalable systems and shipping products people love 💻✨
+        </p>
+
+        <div class="hero-actions">
+  <a href="#projects" class="btn-learn">Learn More</a>
+  
+  <a href="https://drive.google.com/uc?export=download&id=1NbICIPTS6nwivq9CEHmpR3LlnXMbxqUK"
+     class="btn-resume"
+     id="resumeBtn"
+     target="_blank"
+     rel="noopener noreferrer">
+     Get Resume
+  </a>
+</div>
+      </div>
+
+      <!-- Floating keyword chips -->
+      <div class="float-chips" aria-hidden="true">
+        <div class="chip chip-1">Clean Code</div>
+        <div class="chip chip-2">UI Magic</div>
+        <div class="chip chip-3">Innovation</div>
+        <div class="chip chip-4"> MERN Stack</div>
+        <div class="chip chip-5">Open Source</div>
+      </div>
+
+      <!-- Right — code editor card -->
+      <div class="hero-right">
+        <div class="code-card" id="codeCard">
+          <div class="ccard-bar">
+            <div class="ccard-dot r"></div>
+            <div class="ccard-dot y"></div>
+            <div class="ccard-dot g"></div>
+            <span class="ccard-title">developer.js</span>
+            <span class="ccard-lang">JavaScript</span>
+          </div>
+          <div class="ccard-inner">
+            <div class="line-nums" id="lineNums"></div>
+            <div class="ccard-body"  id="codeBody"></div>
+          </div>
+          <div class="ccard-progress"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════ SKILLS ══════════ -->
+  <section id="skills">
+    <div class="sec-inner">
+      <div class="sec-badge">Tech Stack</div>
+      <h2 class="sec-title">Skills &amp; Technologies</h2>
+      <div id="skills-canvas-wrap">
+        <canvas id="skills-canvas"></canvas>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ══════════ EXPERIENCE ══════════ -->
+  <section id="experience">
+    <div class="sec-inner">
+      <div class="sec-badge">Career</div>
+      <h2 class="sec-title">Work Experience</h2>
+      <div class="timeline">
+
+        <div class="titem rev">
+          <div class="t-period">JAN 2026 — PRESENT</div>
+          <div class="t-role"> Full Stack Engineer</div>
+          <div class="t-company">SS Infotech · Nagpur, IN</div>
+          <ul class="t-desc">
+           <li>Developing a CRM-based online aptitude testing system to streamline candidate assessment processes</li>
+  <li>Building responsive frontend interfaces using React.js for better user experience</li>
+  <li>Designing and integrating RESTful APIs using Node.js and Express.js</li>
+  <li>Working with MongoDB/MySQL to manage and optimize database operations</li>
+  <li>Implementing authentication and role-based access control for secure system usage</li>
+  <li>Collaborating on real-time features and improving system performance and scalability</li>
+</ul>
+        </div>
+
+        <div class="titem rev">
+          <div class="t-period">FEB 2025 — MAR 2025</div>
+          <div class="t-role">Virtual Internship (Simulation)</div>
+          <div class="t-company">Walmart · Remote</div>
+          <ul class="t-desc">
+             <li>Designed UML class diagrams for data pipeline processors to improve data flow efficiency</li>
+  <li>Created normalized ER diagrams ensuring data integrity in relational databases</li>
+  <li>Automated data aggregation and extraction using Python for efficient data processing</li>
+          </ul>
+        </div>
+
+        
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ EDUCATION ══════════ -->
+  <section id="education">
+    <div class="sec-inner">
+      <div class="sec-badge">Academic</div>
+      <h2 class="sec-title">Education</h2>
+      <div class="edu-grid">
+
+        <div class="edu-card rev">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-degree">Btech in Computer Science &amp; Engineering</div>
+          <div class="edu-school">SIT, Nagpur</div>
+          <div class="edu-year">// 2022 — 2026</div>
+          <span class="edu-gpa">CGPA: 7.08 / 10</span>
+        </div>
+
+        <div class="edu-card rev">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-degree">Higher Secondary (XII) — Science</div>
+          <div class="edu-school">Taywade College Nagpur</div>
+          <div class="edu-year">// 2020 — 2022</div>
+          <span class="edu-gpa">Percentage: 76.5%</span>
+        </div>
+
+
+          <div class="edu-card rev">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-degree"> Secondary (X) — Science</div>
+          <div class="edu-school">LDB  Nagpur</div>
+          <div class="edu-year">// 2019 — 2020</div>
+          <span class="edu-gpa">Percentage: 79%</span>
+        </div>
+
+
+     
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PROJECTS ══════════ -->
+  <section id="projects">
+    <div class="sec-inner">
+      <div class="sec-badge">Portfolio</div>
+      <h2 class="sec-title">Featured Projects</h2>
+      <div class="proj-grid">
+
+
+        <div class="proj-card rev">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#1a0d2a,#3a1a5c)">🤖</div>
+          <div class="proj-body">
+            <div class="proj-live">Live</div>
+            <div class="proj-name">QuickGpt — AI  Assistant</div>
+            <div class="proj-desc">Built a full-stack AI platform  for text generation and AI image
+creation, storing generated image URLs in MongoDB for a community sharing gallery..</div>
+            <div class="proj-tags">
+              <span class="ptag o">Node.js</span><span class="ptag o">OpenAI</span>
+              <span class="ptag c">React.js</span><span class="ptag g">MongoDB</span>
+              <span class="ptag c">Express.js</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="plink">↗ Live Demo</a>
+              <a href="https://github.com/gauravkatre/AI-chatbot" class="plink">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>  
+
+        <div class="proj-card rev">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#0d1b2a,#1a3a5c)">🍪</div>
+          <div class="proj-body">
+            <div class="proj-live">Live</div>
+            <div class="proj-name">AI-Powered Cookie Security Analyzer</div>
+            <div class="proj-desc"> Built a full-stack web security tool analyzing 20+ cookie attributes using a hybrid CatBoost ML model
+and rule-based engine, achieving 92%+ classification accuracy.</div>
+            <div class="proj-tags">
+              <span class="ptag c">Python</span><span class="ptag c">Flask</span>
+              <span class="ptag g">CatBoost</span><span class="ptag o">Rule-based</span><span class="ptag c">JavaScript</span>
+            </div>
+            <div class="proj-links">
+             
+              <a href="https://github.com/gauravkatre/AI-Powered-Cookie-Security-Analyzer" class="plink">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card rev">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#0d2a1b,#1a5c3a)">📊</div>
+          <div class="proj-body">
+            
+            <div class="proj-name">Sales Website (Mendix)</div>
+            <div class="proj-desc">Delivered a fully functional sales management application on Mendix , Configured role-based access control for 3 user roles, enforcing data segregation across business units.</div>
+            <div class="proj-tags">
+             
+              <span class="ptag g">MongoDB</span><span class="ptag c">Mendix</span>
+            </div>
+            <div class="proj-links">
+           
+              <a href="https://github.com/gauravkatre/Real-Time-Sales-Tracking-System-For-Enhanced-Business-Insights-Using-Mendix" class="plink">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card rev">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#2a1b0d,#5c3a1a)">♻️</div>
+          <div class="proj-body">
+           
+            <div class="proj-name">AI-Powered-Waste-Management-Sustainability-Assistant</div>
+            <div class="proj-desc">A Streamlit application integrating TensorFlow CNN and Cohere AI to deliver intelligent waste classification, sustainable lifestyle recommendations, and an interactive chatbot for eco-conscious assistance.</div>
+            <div class="proj-tags">
+              <span class="ptag c">Streamlit</span><span class="ptag o">TensorFlow</span>
+              <span class="ptag g">Python</span><span class="ptag g">Cohere AI</span>
+            </div>
+            <div class="proj-links">
+           
+              <a href="https://github.com/gauravkatre/AI-Powered-Waste-Management-Sustainability-Assistant" class="plink">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        
+
+        <div class="proj-card rev">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#0d2a2a,#1a5c5c)">📋</div>
+          <div class="proj-body">
+            
+            <div class="proj-name">Student-Performance-Predictor</div>
+            <div class="proj-desc">A machine learning model to predict student performance based on various factors.</div>
+            <div class="proj-tags">
+              <span class="ptag c">Python</span><span class="ptag c">Langchain</span>
+              <span class="ptag g">Random Forest</span><span class="ptag o">OpenAI</span>
+            </div>
+            <div class="proj-links">
+              
+              <a href="https://github.com/gauravkatre/Student-Performance-Predictor" class="plink">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card rev">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#2a2a0d,#5c5c1a)">📚</div>
+          <div class="proj-body">
+           
+            <div class="proj-name">Library-Book-Management-System</div>
+            <div class="proj-desc">A comprehensive library management system for handling book inventories, user registrations, and borrowing processes.</div>
+            <div class="proj-tags">
+              <span class="ptag c">Node.js</span><span class="ptag g">Express.js</span>
+              <span class="ptag g">MongoDB</span><span class="ptag c">JavaScript</span>
+            </div>
+            <div class="proj-links">
+             
+              <a href="https://github.com/gauravkatre/Library-Book-Management-System" class="plink">⌥ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section id="contact">
+    <div class="sec-inner">
+      <div class="sec-badge">Let's Talk</div>
+      <h2 class="sec-title">Get In Touch</h2>
+      <div class="contact-grid rev">
+
+        <div class="contact-intro">
+          <p>
+            I'm open to full-time roles, freelance projects and interesting collaborations.
+            Whether you have a product idea, need a technical partner, or just want to talk
+            tech — my inbox is always open.
+          </p>
+          <div class="clinks">
+            <a href="mailto:katregaurav02@gmail.com" class="clink">
+              <span class="ico">📧</span> katregaurav02@gmail.com
+            </a>
+            <a href="tel:+919975219160" class="clink">
+              <span class="ico">📱</span> +91 9975219160
+            </a>
+            <a href="https://www.linkedin.com/in/gaurav-katre-3b49a9254" target="_blank" class="clink">
+              <span class="ico">💼</span> linkedin.com/in/gauravkatre
+            </a>
+            <a href="https://github.com/gauravkatre" target="_blank" class="clink">
+              <span class="ico">🐙</span> github.com/gauravkatre
+            </a>
+          </div>
+        </div>
+
+        <form class="cform" id="contactForm">
+          <div class="fg">
+            <label for="fname">Name</label>
+            <input type="text" name="from_name" id="fname" placeholder="Your Name" required />
+          </div>
+          <div class="fg">
+            <label for="femail">Email</label>
+            <input type="email" name="from_email" id="femail" placeholder="Your Email" required />
+          </div>
+          <div class="fg">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" rows="5" placeholder="Let's build something amazing..." required></textarea>
+          </div>
+          <button type="submit" class="btn-send">Send Message →</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer>
+    <p>
+      Crafted with ❤️ by <span>Gaurav Katre</span> ·
+      Full Stack Engineer · Nagpur, India · © 2026
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

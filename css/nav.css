@@ -1,0 +1,66 @@
+/* ══════════════════════════════════════════
+   nav.css  —  pill navigation bar
+══════════════════════════════════════════ */
+
+nav {
+  position: fixed;
+  top: 1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 500;
+  background: rgba(10, 22, 40, 0.82);
+  border: 1px solid rgba(0, 230, 200, 0.22);
+  border-radius: 50px;
+  padding: .55rem .6rem;
+  display: flex;
+  gap: .3rem;
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 0 40px rgba(0, 230, 200, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  text-decoration: none;
+  color: var(--text);
+  font-size: .78rem;
+  font-weight: 500;
+  padding: .5rem 1.1rem;
+  border-radius: 50px;
+  transition: all .22s;
+  white-space: nowrap;
+}
+
+nav a .ni { font-size: .8rem; }
+
+nav a:hover,
+nav a.active {
+  background: rgba(0, 230, 200, 0.12);
+  color: var(--cyan);
+}
+
+nav a.active {
+  border: 1px solid rgba(0, 230, 200, 0.3);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  nav {
+    padding: .45rem .5rem;
+    gap: .1rem;
+  }
+  nav a {
+    padding: .45rem .7rem;
+    font-size: .7rem;
+  }
+  nav a .ni { display: none; }
+}
+
+@media (max-width: 480px) {
+  nav a span:not(.ni) { display: none; }
+  nav a .ni { display: inline; }
+  nav a { padding: .5rem .7rem; }
+}
